@@ -31,12 +31,13 @@ public class FirstAtOrAfter {
 //        return low == times.size() ? -1 : low;
 //    }
 
+    // Time: O(log n)  Space: O(1)
     public static int firstAtOrAfter(List<Long> times, long t) {
         int low = 0;
         int high = times.size();
         while(low < high) {
             int mid = low + (high - low) / 2;
-            if(times.get(mid) > t) {
+            if(times.get(mid) >= t) {
                 high = mid;
             } else {
                 low = mid + 1;
