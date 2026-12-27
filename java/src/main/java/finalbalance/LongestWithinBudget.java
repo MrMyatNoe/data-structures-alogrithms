@@ -15,6 +15,7 @@ public class LongestWithinBudget {
 //        System.out.println(longestWithinBudget(new ArrayList<>(), 100));                      // expected 0
     }
 
+    // Time: O(n)  Space: O(1)
     public static int longestWithinBudget(List<Integer> amounts, long budget) {
         // Write your code here
         int left = 0;
@@ -30,6 +31,6 @@ public class LongestWithinBudget {
             int currentLength = i - left + 1;
             best = Math.max(best, currentLength);
         }
-        return -1;
+        return best;
     }
 }
